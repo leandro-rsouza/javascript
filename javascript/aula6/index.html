@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title> Aprendendo JavaScript </title>
+</head>
+<body style="text-align: center;" onload="alert('Terminou de Carregar!')" onresize="alert('Houve um Redimencionamento!')">
+	
+	<p> <b> Eventos de Clique </b> </p>
+	<button onclick="ola()"> Um Clique </button> <br> <br>
+	<button ondblclick="cumprimento()"> Dois Cliques </button> <br> <br>
+	<hr>
+
+	<p> <b> Eventos de Mouse </b> </p>
+	<p id="texto"> </p>
+	<div id="teste" style="width: 50%; height: 100px; background:blue; vertical-align: center; margin: auto;"
+		onmouseover="mudaVermelho()" onmouseout="mudaAzul()" onmousemove="adiciona()">
+	</div>
+	
+	<div id="teste2" style="width: 50%; height: 100px; background:gray; vertical-align: center; margin: auto;"
+		onmousedown="clicou()" onmouseup="soltou()">
+	</div>
+
+	<p> <b> Eventos de Foco </b> </p>
+	<input id="campo" style="padding: 20px; width: 300px; font-size:30px; text-transform: capitalize;" value="Já Vem Com O Texto"
+		onfocus="limpaTexto()" onblur="saiu()">
+	
+		<select id="itens" style="padding: 20px; width: 300px; font-size:30px; text-transform: capitalize;" onchange="mudou()">
+		<option value="1"> Valor 1 </option>
+		<option value="2"> Valor 2 </option>
+		<option value="3"> Valor 3 </option>
+	</select> <br>
+
+	<p> <b> Eventos de Teclado </b> </p>
+	<input id="campo2" style="padding: 20px; width: 300px; font-size:30px; text-transform: capitalize;"
+		onkeypress="tecla1()" placeholder="onkeypress">
+	<p id="texto2"> </p>
+
+	<input id="campo3" style="padding: 20px; width: 300px; font-size:30px; text-transform: capitalize;"
+		onkeyup="tecla2()" placeholder="onkeyup">
+	<p id="texto3"> </p>
+
+	<input id="campo4" style="padding: 20px; width: 300px; font-size:30px; text-transform: capitalize;"
+		onkeydown="tecla3()" placeholder="onkeydown">
+	<p id="texto4"> </p>
+<script src="eventos.js"></script>
+</body>
+</html>
